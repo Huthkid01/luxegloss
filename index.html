@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeGloss | Premium Lip Gloss</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">💄</span>
+                Luxe<span>Gloss</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="nav-btn" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-nav-link active">Home</a>
+            <a href="#products" class="mobile-nav-link">Shop</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">
+                    Luxury Shine, <span class="highlight">Everyday</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-up" data-delay="0.1">
+                    Premium lip gloss that delivers unmatched shine, hydration, and luxury in every swipe.
+                </p>
+                <a href="#products" class="btn btn-primary animate-fade-up" data-delay="0.2">
+                    <span>Shop Collection</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="hero-image animate-fade-left">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Premium Lip Gloss" loading="lazy">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title">Our Collection</h2>
+                <p class="section-subtitle">Discover our premium range of lip glosses</p>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title">About LuxeGloss</h2>
+                <p class="section-subtitle">Where Beauty Meets Innovation</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image animate-fade-left">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                             alt="Our Story" loading="lazy">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text animate-fade-up">
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Our Mission</h3>
+                            <p>To create premium lip gloss that combines luxury with comfort, delivering professional shine that lasts all day.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Cruelty-Free & Vegan</h3>
+                            <p>All our products are 100% cruelty-free and vegan. We never test on animals and use only ethical ingredients.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h3>Premium Quality</h3>
+                            <p>Formulated with vitamin E, jojoba oil, and hyaluronic acid for maximum hydration and shine without stickiness.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">10,000+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Shades Available</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info animate-fade-up">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Call Us</h3>
+                        <p>+234 123 456 7890</p>
+                        <p class="contact-note">Monday - Friday, 9AM - 6PM</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p>hello@luxegloss.com</p>
+                        <p class="contact-note">We respond within 24 hours</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Visit Us</h3>
+                        <p>123 Beauty Street</p>
+                        <p>Lagos, Nigeria</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container animate-fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" name="contactName" required 
+                                   placeholder="Your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required 
+                                   placeholder="Your email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" name="contactSubject" required 
+                                   placeholder="How can we help?">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="4" required 
+                                      placeholder="Your message..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Floating Icon -->
+    <button class="cart-icon-fab animate-bounce" id="cartFab" aria-label="Open cart">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- Cart Side Panel -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart" aria-label="Close cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically loaded here -->
+            <div class="empty-cart" id="emptyCart">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount" id="totalAmount">₦0</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content animate-scale">
+            <div class="modal-header">
+                <h3>Checkout</h3>
+                <button class="close-modal" id="closeCheckout" aria-label="Close checkout">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <form class="checkout-form" id="checkoutForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" required 
+                           placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required 
+                           placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Shipping Address</label>
+                    <textarea id="address" name="address" rows="3" required 
+                              placeholder="Enter your complete shipping address"></textarea>
+                </div>
+                
+                <div class="order-summary">
+                    <h4>Order Summary</h4>
+                    <div id="orderSummary">
+                        <!-- Order items will be dynamically loaded here -->
+                    </div>
+                    <div class="order-total">
+                        <span>Total:</span>
+                        <span id="orderTotal">₦0</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full" id="submitOrder">
+                    Place Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content payment-modal animate-scale">
+            <div class="modal-header">
+                <h3>Complete Payment</h3>
+                <button class="close-modal" id="closePayment" aria-label="Close payment">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="payment-instructions">
+                <div class="payment-details">
+                    <h4><i class="fas fa-university"></i> Bank Transfer Details</h4>
+                    <div class="account-info">
+                        <div class="info-item">
+                            <span>Bank Name:</span>
+                            <strong>LuxeGloss Bank</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Account Name:</span>
+                            <strong>LuxeGloss Beauty</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Account Number:</span>
+                            <strong class="account-number">0123456789</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Amount to Pay:</span>
+                            <strong class="payment-amount" id="paymentAmount">₦0</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="payment-note">
+                    <p><i class="fas fa-info-circle"></i> Please transfer the exact amount to the account above. Include your order reference in the payment description.</p>
+                </div>
+                
+                <div class="payment-actions">
+                    <button class="btn btn-primary btn-full" id="confirmPayment">
+                        <i class="fab fa-whatsapp"></i>
+                        I Have Made Payment
+                    </button>
+                    <button class="btn btn-secondary btn-full" id="cancelPayment">
+                        Cancel Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="successToast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message">Item added to cart!</span>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Processing...</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">💄</span>
+                        Luxe<span>Gloss</span>
+                    </a>
+                    <p class="footer-description">
+                        Luxury lip gloss that delivers professional shine with everyday comfort.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#products">Shop</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> +234 91 5159 4935</p>
+                    <p><i class="fas fa-envelope"></i> hello@luxegloss.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 LuxeGloss. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
